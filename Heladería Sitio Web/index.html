@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍨 La Heladería Virtual - ¡Compra el Tuyo!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>La Heladería **"El Sabor Frío"**</h1>
+        <p>Tu destino digital para los postres más deliciosos.</p>
+        <div class="header-imagen-container">
+            <img src="placeholder_imag1.jpg" alt="Helados variados" id="imag1">
+        </div>
+    </header>
+
+    <nav class="site-nav">
+        <ul>
+            <li><a href="#sabores">Nuestros Sabores</a></li>
+            <li><a href="#carrito-section">Tu Carrito</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="site-main">
+        <section id="sabores" class="section-sabores">
+            <h2>🍦 Nuestros Sabores Exquisitos 🍦</h2>
+            <div class="contenedor-sabores">
+                <div class="sabor" data-nombre="Vainilla Clásica" data-precio="2.50">
+                    <img src="placeholder_imag2.jpg" alt="Helado de Vainilla" id="imag2">
+                    <h3>Vainilla Clásica</h3>
+                    <p class="descripcion">La cremosidad inigualable de la **vainilla de Madagascar**. Perfecta para acompañar cualquier postre o disfrutar sola.</p>
+                    <p class="precio">$2.50</p>
+                    <button class="agregar-carrito">Agregar al Carrito</button>
+                </div>
+
+                <div class="sabor" data-nombre="Chocolate Intenso" data-precio="3.00">
+                    <img src="placeholder_imag3.jpg" alt="Helado de Chocolate" id="imag3">
+                    <h3>Chocolate Intenso</h3>
+                    <p class="descripcion">Hecho con el **mejor cacao belga**. Un sabor rico y profundo para los amantes del chocolate verdadero.</p>
+                    <p class="precio">$3.00</p>
+                    <button class="agregar-carrito">Agregar al Carrito</button>
+                </div>
+
+                <div class="sabor" data-nombre="Fresa Natural" data-precio="2.75">
+                    <img src="placeholder_imag_fresa.jpg" alt="Helado de Fresa">
+                    <h3>Fresa Natural</h3>
+                    <p class="descripcion">Refrescante y ligero, elaborado con **fresas frescas de temporada**. Un clásico veraniego.</p>
+                    <p class="precio">$2.75</p>
+                    <button class="agregar-carrito">Agregar al Carrito</button>
+                </div>
+            </div>
+        </section>
+        
+        <div class="separador"></div>
+
+        <section id="carrito-section" class="section-carrito">
+            <h2>🛒 Tu Carrito de Compras</h2>
+            <div id="carrito-items" class="lista-carrito">
+                <p>Tu carrito está vacío.</p>
+            </div>
+            <div class="carrito-footer">
+                <p>Total a Pagar: **$<span id="total-carrito">0.00</span>**</p>
+                <button id="pagar-simulacro" class="btn-pagar">Pagar y Terminar Simulacro</button>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" class="site-footer">
+        <p>&copy; 2025 La Heladería Virtual. Simulación de Compra.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+/* Variables de color */
+:root {
+    --color-principal: #f4a261; /* Color tipo naranja/durazno */
+    --color-secundario: #e9c46a; /* Color tipo amarillo claro */
+    --color-fondo: #fefcfc;
+    --color-texto: #264653;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+/* Header y Navegación */
+.site-header {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.site-header h1 {
+    margin-bottom: 5px;
+}
+
+.header-imagen-container img {
+    max-width: 150px;
+    height: auto;
+    border-radius: 50%;
+    margin-top: 10px;
+    border: 5px solid var(--color-secundario);
+}
+
+.site-nav {
+    background-color: var(--color-secundario);
+    padding: 10px 0;
+}
+
+.site-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.site-nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.site-nav ul li a {
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.site-nav ul li a:hover {
+    color: #e76f51; /* Un color de acento */
+}
+
+/* Contenido Principal */
+.site-main {
+    padding: 20px;
+}
+
+.section-sabores h2, .section-carrito h2 {
+    text-align: center;
+    color: var(--color-principal);
+    margin-bottom: 25px;
+}
+
+.contenedor-sabores {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.sabor {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.sabor img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.sabor h3 {
+    color: var(--color-texto);
+    margin-top: 0;
+}
+
+.descripcion {
+    font-size: 0.9em;
+    color: #666;
+    height: 60px; /* Asegura un alto uniforme para la descripción */
+}
+
+.precio {
+    font-weight: bold;
+    color: #e76f51;
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.agregar-carrito {
+    background-color: var(--color-principal);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.agregar-carrito:hover {
+    background-color: #e76f51;
+}
+
+/* Carrito */
+.separador {
+    height: 1px;
+    background-color: #ccc;
+    margin: 40px 0;
+}
+
+.section-carrito {
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.lista-carrito div {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.lista-carrito button {
+    background-color: #e76f51;
+    color: white;
+    border: none;
+    padding: 3px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.8em;
+}
+
+.carrito-footer {
+    margin-top: 20px;
+    text-align: right;
+    font-size: 1.3em;
+}
+
+.btn-pagar {
+    background-color: #2a9d8f; /* Un color de pago más distintivo */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-pagar:hover {
+    background-color: #264653;
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--color-texto);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
